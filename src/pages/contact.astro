@@ -1,0 +1,563 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Contact — Island AI</title>
+		<meta name="description" content="Get in touch with the Island AI team. Sales, support, press, or just say hello." />
+		<link rel="stylesheet" href="/styles/island-tokens.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Contact — Island AI" />
+		<meta property="og:description" content="Get in touch with the Island AI team. Sales, support, press, or just say hello." />
+		<meta property="og:image" content="/og-image.svg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Contact — Island AI" />
+		<meta name="twitter:description" content="Get in touch with the Island AI team. Sales, support, press, or just say hello." />
+	</head>
+	<body>
+		<Nav />
+		<main>
+			<section class="page-hero" aria-labelledby="page-title">
+				<div class="container">
+					<h1 id="page-title" class="reveal">Contact us</h1>
+					<p class="page-lead reveal">Sales, support, press, or just say hello. We read every message.</p>
+				</div>
+			</section>
+
+			<section class="contact-section" aria-labelledby="contact-heading">
+				<div class="container">
+					<div class="contact-grid">
+						<div class="contact-info reveal">
+							<h2 id="contact-heading">Get in touch</h2>
+							<p>We're a small team, so we may not reply instantly — but we do reply. Choose the right channel for the fastest response:</p>
+
+							<ul class="contact-methods">
+								<li class="contact-method">
+									<div class="method-icon" aria-hidden="true">
+										<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+									</div>
+									<div class="method-content">
+										<h3>General &amp; Support</h3>
+										<a href="mailto:hello@island-ai.com">hello@island-ai.com</a>
+										<p class="method-note">Best for: questions, bug reports, feature requests</p>
+									</div>
+								</li>
+								<li class="contact-method">
+									<div class="method-icon" aria-hidden="true">
+										<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+									</div>
+									<div class="method-content">
+										<h3>Security</h3>
+										<a href="mailto:security@island-ai.com">security@island-ai.com</a>
+										<p class="method-note">Best for: vulnerability reports, responsible disclosure</p>
+									</div>
+								</li>
+								<li class="contact-method">
+									<div class="method-icon" aria-hidden="true">
+										<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+									</div>
+									<div class="method-content">
+										<h3>Sales &amp; Enterprise</h3>
+										<a href="mailto:sales@island-ai.com">sales@island-ai.com</a>
+										<p class="method-note">Best for: team licenses, air-gapped deployments, SSO</p>
+									</div>
+								</li>
+								<li class="contact-method">
+									<div class="method-icon" aria-hidden="true">
+										<svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+									</div>
+									<div class="method-content">
+										<h3>Press &amp; Media</h3>
+										<a href="mailto:press@island-ai.com">press@island-ai.com</a>
+										<p class="method-note">Best for: interviews, assets, review access</p>
+									</div>
+								</li>
+							</ul>
+
+							<div class="contact-links">
+								<h3>Community</h3>
+								<div class="link-grid">
+									<a href="https://github.com/island-ai" target="_blank" rel="noopener" class="link-card">
+										<svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+										<div>
+											<span class="link-label">GitHub</span>
+											<span class="link-desc">Issues, discussions, contributions</span>
+										</div>
+									</a>
+									<a href="https://discord.gg/island-ai" target="_blank" rel="noopener" class="link-card">
+										<svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 .077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.675 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.083.083 0 0 0 .031.057 19.9 19.9 0 0 0 5.994 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-.062.077.077 0 0 0 .041-.106 13.107 13.107 0 0 0-.18-1.272.077.077 0 0 1-.007-.128 10.2 10.2 0 0 1 .372-.854.074.074 0 0 1 .105-.038c.176.018.35.04.522.065a.071.071 0 0 0 .07-.006c.97-.676 2.248-1.877 3.275-3.072a.077.077 0 0 1 .083-.028c.31.062.62.1.931.123a.077.077 0 0 0 .078-.054c.163-.653.24-1.134.312-1.733a.07.07 0 0 1 .013-.085 18.48 18.48 0 0 0 1.195-3.79.07.07 0 0 0-.037-.087zm-11.26 12.83c-1.773-.567-2.589-2.017-2.448-3.506.183-1.761 1.361-3.547 3.527-3.547 1.678 0 3.057 1.182 3.432 2.862-.307.85-.842 1.435-1.435 1.842v.052c-.48.33-.777.74-.94 1.113-.146.33-.123.852.132 1.239l.396.596c-.934.12-1.95.01-2.682-.298-.378-.16-.633-.345-.844-.474a.07.07 0 0 1-.03-.11v-.483c0-.805.612-1.86 1.997-2.027 1.18-.136 2.045.744 2.213 1.658.083.45.05.823-.112 1.125l-.37.69a1.7 1.7 0 0 1-.664.613c-.809.33-1.61.462-2.37.351-.676-.097-1.36-.378-1.724-.876a.07.07 0 0 0-.118-.038 11.2 11.2 0 0 0-.46.03c-.276.056-.546.103-.804.162.087.843.35 1.655.877 2.266-.594.51-1.41.724-2.22.502a.077.077 0 0 1-.11-.085zm9.53-5.203c-.363.43-.654.84-.97 1.21a.073.073 0 0 1-.09.017 6.112 6.112 0 0 1-.768-.142.077.077 0 0 1-.048-.119 3.4 3.4 0 0 0-.087-.84.07.07 0 0 1-.004-.103c.256-.536.53-1.13.681-1.65a.073.073 0 0 1 .09-.017c.448.114 1.013.282 1.406.577a.075.075 0 0 1 .03.1c-.036.213-.097.414-.14.622a.076.076 0 0 0 .023.1z"/></svg>
+										<div>
+											<span class="link-label">Discord</span>
+											<span class="link-desc">Chat with the team and community</span>
+										</div>
+									</a>
+									<a href="https://twitter.com/island_ai" target="_blank" rel="noopener" class="link-card">
+										<svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 9.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+										<div>
+											<span class="link-label">Twitter / X</span>
+											<span class="link-desc">Announcements and updates</span>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="contact-form-wrapper reveal-scale">
+							<div class="form-card">
+								<h3>Send a message</h3>
+								<form class="contact-form" action="#" method="POST">
+									<div class="form-row">
+										<div class="form-group">
+											<label for="name">Name <span class="required" aria-hidden="true">*</span></label>
+											<input type="text" id="name" name="name" required autocomplete="name" />
+										</div>
+										<div class="form-group">
+											<label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+											<input type="email" id="email" name="email" required autocomplete="email" />
+										</div>
+									</div>
+									<div class="form-group">
+										<label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
+										<select id="subject" name="subject" required>
+											<option value="">Select a topic</option>
+											<option value="general">General inquiry</option>
+											<option value="support">Technical support</option>
+											<option value="sales">Sales &amp; enterprise</option>
+											<option value="security">Security / vulnerability</option>
+											<option value="press">Press &amp; media</option>
+											<option value="other">Other</option>
+										</select>
+									</div>
+									<div class="form-group">
+										<label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+										<textarea id="message" name="message" rows="6" required placeholder="Tell us what's on your mind..."></textarea>
+									</div>
+									<div class="form-group checkbox-group">
+										<input type="checkbox" id="newsletter" name="newsletter" />
+										<label for="newsletter">Keep me updated on Island releases (optional)</label>
+									</div>
+									<button type="submit" class="btn btn-primary btn-full">Send message</button>
+									<p class="form-note">By submitting, you agree to our <a href="/privacy">Privacy Policy</a>. We don't sell your data.</p>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="faq-section" aria-labelledby="faq-heading">
+				<div class="container">
+					<header class="section-head reveal">
+						<h2 id="faq-heading" class="section-title">Common questions</h2>
+						<p class="section-lead">Quick answers before you write.</p>
+					</header>
+					<dl class="faq-list reveal-stagger">
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-1">Does Island work offline?</button></dt>
+							<dd id="faq-1" class="faq-answer" hidden>Yes. The bundled model runs entirely on your machine. No internet required for chat, code tasks, or background jobs.</dd>
+						</div>
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-2">What are the system requirements?</button></dt>
+							<dd id="faq-2" class="faq-answer" hidden>Windows 10/11 (64-bit), 4 GB RAM minimum (8 GB recommended), 2 GB disk space. GPU optional but speeds up inference significantly.</dd>
+						</div>
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-3">Can I use my own API keys?</button></dt>
+							<dd id="faq-3" class="faq-answer" hidden>Yes. Settings lets you add OpenAI, Anthropic, or any OpenAI-compatible endpoint. Local model remains the default.</dd>
+						</div>
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-4">Is there a free version?</button></dt>
+							<dd id="faq-4" class="faq-answer" hidden>Island is free for personal use. Team and enterprise licenses add SSO, air-gapped deployment, and priority support.</dd>
+						</div>
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-5">How do I report a bug?</button></dt>
+							<dd id="faq-5" class="faq-answer" hidden>Open an issue on GitHub or email hello@island-ai.com. Include your OS version, Island version, and steps to reproduce.</dd>
+						</div>
+						<div class="faq-item">
+							<dt><button class="faq-question" aria-expanded="false" aria-controls="faq-6">Can I contribute?</button></dt>
+							<dd id="faq-6" class="faq-answer" hidden>Absolutely. Check our GitHub for good first issues. We welcome PRs for the indexer, tray app, installer, and docs.</dd>
+						</div>
+					</dl>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-hero {
+		padding: calc(var(--island-section-pad) + 64px) 5% 3rem;
+		text-align: center;
+		background: var(--island-dark);
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.page-hero h1 {
+		font-size: var(--island-h1);
+		font-weight: 800;
+		letter-spacing: -2px;
+		margin-bottom: 1rem;
+	}
+
+	.page-lead {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		color: var(--island-gray);
+		max-width: 60ch;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.contact-section {
+		padding: var(--island-section-pad);
+	}
+
+	.contact-grid {
+		display: grid;
+		gap: 3rem;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 900px) {
+		.contact-grid {
+			grid-template-columns: 1fr 480px;
+		}
+	}
+
+	.contact-info h2 {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1.5rem;
+	}
+
+	.contact-info > p {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.8;
+		margin-bottom: 2rem;
+	}
+
+	.contact-methods {
+		list-style: none;
+		padding: 0;
+		margin: 0 0 3rem;
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+
+	.contact-method {
+		display: flex;
+		gap: 1rem;
+		padding: 1.5rem;
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+	}
+
+	.method-icon {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 48px;
+		height: 48px;
+		background: rgba(163, 230, 53, 0.1);
+		border-radius: 12px;
+		color: var(--island-lime);
+		flex-shrink: 0;
+	}
+
+	.method-content h3 {
+		font-size: 1rem;
+		font-weight: 700;
+		margin-bottom: 0.25rem;
+	}
+
+	.method-content a {
+		font-family: var(--island-mono);
+		font-size: var(--island-small);
+		color: var(--island-lime);
+		word-break: break-all;
+	}
+
+	.method-content a:hover {
+		text-decoration: underline;
+	}
+
+	.method-note {
+		font-size: var(--island-small);
+		color: var(--island-gray);
+		margin: 0.25rem 0 0;
+	}
+
+	.contact-links h3 {
+		font-size: 1rem;
+		font-weight: 700;
+		margin-bottom: 1rem;
+	}
+
+	.link-grid {
+		display: grid;
+		gap: 0.75rem;
+	}
+
+	@media (min-width: 480px) {
+		.link-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	.link-card {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 1rem;
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		color: var(--island-text-muted);
+		transition: border-color var(--island-motion), color var(--island-motion);
+	}
+
+	.link-card:hover {
+		border-color: var(--island-lime);
+		color: var(--island-white);
+	}
+
+	.link-card svg {
+		color: var(--island-lime);
+		flex-shrink: 0;
+	}
+
+	.link-card div {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.link-label {
+		font-size: var(--island-small);
+		font-weight: 600;
+		color: var(--island-white);
+	}
+
+	.link-desc {
+		font-size: 0.75rem;
+		color: var(--island-gray);
+	}
+
+	.form-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 2rem;
+	}
+
+	.form-card h3 {
+		font-size: 1.125rem;
+		font-weight: 700;
+		margin-bottom: 1.5rem;
+	}
+
+	.contact-form {
+		display: flex;
+		flex-direction: column;
+		gap: 1.25rem;
+	}
+
+	.form-row {
+		display: grid;
+		gap: 1rem;
+	}
+
+	@media (min-width: 480px) {
+		.form-row {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+
+	.form-group {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.form-group label {
+		font-size: var(--island-small);
+		font-weight: 500;
+		color: var(--island-white);
+	}
+
+	.required {
+		color: var(--island-lime);
+	}
+
+	.form-group input,
+	.form-group select,
+	.form-group textarea {
+		padding: 12px 16px;
+		background: var(--island-dark);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-button);
+		color: var(--island-white);
+		font-family: var(--island-sans);
+		font-size: var(--island-body);
+		min-height: 44px;
+		transition: border-color var(--island-motion);
+	}
+
+	.form-group input:focus,
+	.form-group select:focus,
+	.form-group textarea:focus {
+		outline: none;
+		border-color: var(--island-lime);
+	}
+
+	.form-group textarea {
+		resize: vertical;
+		min-height: 120px;
+	}
+
+	.checkbox-group {
+		flex-direction: row;
+		align-items: center;
+		gap: 0.75rem;
+	}
+
+	.checkbox-group input {
+		width: 18px;
+		height: 18px;
+		accent-color: var(--island-lime);
+		min-height: auto;
+	}
+
+	.checkbox-group label {
+		font-size: var(--island-small);
+		color: var(--island-text-muted);
+		margin: 0;
+	}
+
+	.btn-full {
+		width: 100%;
+		min-height: 48px;
+		margin-top: 0.5rem;
+	}
+
+	.form-note {
+		font-size: var(--island-small);
+		color: var(--island-gray);
+		margin: 0.5rem 0 0;
+		text-align: center;
+	}
+
+	.form-note a:hover {
+		color: var(--island-lime);
+	}
+
+	.faq-section {
+		padding: var(--island-section-pad);
+		background: var(--island-dark);
+	}
+
+	.section-head {
+		text-align: center;
+		max-width: 700px;
+		margin: 0 auto 3rem;
+	}
+
+	.section-title {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1rem;
+	}
+
+	.section-lead {
+		font-size: 1.125rem;
+		color: var(--island-gray);
+		line-height: 1.6;
+	}
+
+	.faq-list {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.faq-item {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		overflow: hidden;
+	}
+
+	.faq-question {
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 1.25rem 1.5rem;
+		background: none;
+		border: none;
+		color: var(--island-white);
+		font-family: var(--island-sans);
+		font-size: var(--island-body);
+		font-weight: 600;
+		text-align: left;
+		cursor: pointer;
+		transition: background var(--island-motion);
+	}
+
+	.faq-question:hover {
+		background: rgba(163, 230, 53, 0.05);
+	}
+
+	.faq-question::after {
+		content: '';
+		display: inline-block;
+		width: 20px;
+		height: 20px;
+		background: url("data:image/svg+xml,%3Csvg width='20' height='20' fill='none' stroke='%23a3e635' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;
+		transition: transform var(--island-motion);
+		flex-shrink: 0;
+		margin-left: 1rem;
+	}
+
+	.faq-question[aria-expanded="true"]::after {
+		transform: rotate(180deg);
+	}
+
+	.faq-answer {
+		padding: 0 1.5rem 1.5rem;
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.7;
+	}
+</style>
+
+<script>
+	(function () {
+		// FAQ accordion
+		var questions = document.querySelectorAll('.faq-question');
+		questions.forEach(function (btn) {
+			btn.addEventListener('click', function () {
+				var expanded = btn.getAttribute('aria-expanded') === 'true';
+				var answerId = btn.getAttribute('aria-controls');
+				var answer = document.getElementById(answerId);
+				btn.setAttribute('aria-expanded', !expanded);
+				if (!expanded) {
+					answer.hidden = false;
+				} else {
+					answer.hidden = true;
+				}
+			});
+		});
+	})();
+</script>

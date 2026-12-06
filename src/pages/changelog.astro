@@ -1,0 +1,552 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Changelog — Island AI</title>
+		<meta name="description" content="Island AI release notes. Track new features, improvements, and fixes for every version." />
+		<link rel="stylesheet" href="/styles/island-tokens.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Changelog — Island AI" />
+		<meta property="og:description" content="Island AI release notes. Track new features, improvements, and fixes for every version." />
+		<meta property="og:image" content="/og-image.svg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Changelog — Island AI" />
+		<meta name="twitter:description" content="Island AI release notes. Track new features, improvements, and fixes for every version." />
+	</head>
+	<body>
+		<Nav />
+		<main>
+			<section class="page-hero" aria-labelledby="page-title">
+				<div class="container">
+					<h1 id="page-title" class="reveal">Changelog</h1>
+					<p class="page-lead reveal">Release notes for every version. We follow <a href="https://keepachangelog.com" target="_blank" rel="noopener">Keep a Changelog</a> and <a href="https://semver.org" target="_blank" rel="noopener">Semantic Versioning</a>.</p>
+				</div>
+			</section>
+
+			<section class="changelog-section" aria-labelledby="releases-heading">
+				<div class="container">
+					<div class="changelog-grid">
+						<aside class="changelog-sidebar reveal">
+							<div class="sidebar-card">
+								<h3 class="sidebar-title">Versions</h3>
+								<nav class="version-nav" aria-label="Version navigation">
+									<ul class="version-list">
+										<li><a href="#v1-0-0" class="active">v1.0.0 <span class="version-badge stable">Stable</span></a></li>
+										<li><a href="#v0-9-0">v0.9.0 <span class="version-badge beta">Beta</span></a></li>
+										<li><a href="#v0-8-0">v0.8.0 <span class="version-badge beta">Beta</span></a></li>
+										<li><a href="#v0-7-0">v0.7.0 <span class="version-badge alpha">Alpha</span></a></li>
+										<li><a href="#v0-6-0">v0.6.0 <span class="version-badge alpha">Alpha</span></a></li>
+										<li><a href="#v0-5-0">v0.5.0 <span class="version-badge alpha">Alpha</span></a></li>
+									</ul>
+								</nav>
+							</div>
+							<div class="sidebar-card">
+								<h3 class="sidebar-title">Links</h3>
+								<ul class="link-list">
+									<li><a href="https://github.com/island-ai/island/releases" target="_blank" rel="noopener">GitHub Releases</a></li>
+									<li><a href="#download" class="download-link">Download latest</a></li>
+									<li><a href="/blog?category=releases" target="_blank" rel="noopener">Release announcements</a></li>
+								</ul>
+							</div>
+						</aside>
+
+						<div class="changelog-content">
+							<article class="version-entry reveal" id="v1-0-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v1.0.0 <span class="version-badge stable">Stable</span></h2>
+										<time class="version-date" datetime="2025-12-01">December 1, 2025</time>
+									</div>
+									<a href="https://github.com/island-ai/island/releases/tag/v1.0.0" target="_blank" rel="noopener" class="version-link" aria-label="View on GitHub">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+									</a>
+								</header>
+								<p class="version-summary">First stable release. Production-ready local AI assistant for Windows.</p>
+
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li><strong>Background task queues</strong> — Queue long-running work (summarize repo, migrate codebase, generate docs) and get a notification when complete. Tasks persist across restarts.</li>
+											<li><strong>File-aware chat</strong> — Drag files or folders into chat. Island reads, reasons over, and writes changes back to disk. Supports 50+ languages via Tree-sitter.</li>
+											<li><strong>Windows-native installer (NSIS)</strong> — Portable mode (no admin), Start Menu integration, auto-updater, checksum verification, and uninstaller.</li>
+											<li><strong>System tray app</strong> — Quick access, status indicator, global hotkey (Win+Shift+I), and background task monitoring.</li>
+											<li><strong>Model bundling</strong> — Llama 3.2 3B Q4_K_M ships with the installer (~1.2 GB). No separate download needed.</li>
+											<li><strong>GPU acceleration</strong> — DirectML (AMD/Intel/NVIDIA on Windows), CUDA (NVIDIA), and Metal (Apple Silicon via Rosetta) backends.</li>
+											<li><strong>Local indexer (Rust)</strong> — Incremental embedding, semantic search, and symbol navigation. Indexes 50k LOC in ~3 seconds.</li>
+											<li><strong>Bring-your-own-model</strong> — Add OpenAI, Anthropic, or any OpenAI-compatible endpoint in Settings. Local model remains default.</li>
+											<li><strong>Portable ZIP</strong> — No-install option for USB drives, air-gapped machines, and CI runners.</li>
+											<li><strong>SHA-256 checksums</strong> — Published on GitHub Releases and the download page for supply-chain verification.</li>
+										</ul>
+									</section>
+
+									<section class="change-category">
+										<h3 class="category-title changed">Changed</h3>
+										<ul class="change-list">
+											<li>Chat context window expanded to 8k tokens (was 4k) with sliding window summarization.</li>
+											<li>Inference latency reduced ~35% via flash attention and optimized KV cache.</li>
+											<li>Indexer now watches for file changes and updates incrementally (debounced 500ms).</li>
+											<li>Tray app memory footprint reduced from ~180 MB to ~95 MB idle.</li>
+											<li>Settings UI reorganized: Model, Indexing, Privacy, Advanced tabs.</li>
+										</ul>
+									</section>
+
+									<section class="change-category">
+										<h3 class="category-title fixed">Fixed</h3>
+										<ul class="change-list">
+											<li>Memory leak in long-running background tasks (GC pressure from accumulator).</li>
+											<li>Drag-drop on Windows 11 24H2 (DPI awareness mismatch).</li>
+											<li>Indexer crash on binary files misidentified as text (magic-byte check added).</li>
+											<li>Auto-updater false positive on corporate networks with MITM proxies.</li>
+											<li>Tray icon disappearance after explorer.exe restart.</li>
+										</ul>
+									</section>
+
+									<section class="change-category">
+										<h3 class="category-title security">Security</h3>
+										<ul class="change-list">
+											<li>Installer signed with EV certificate (timestamped).</li>
+											<li>Model file integrity verified on first run (SHA-256 match).</li>
+											<li>Local API bound to 127.0.0.1 only; no external network exposure.</li>
+											<li>Settings encrypted with DPAPI (Windows Data Protection API).</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+
+							<article class="version-entry reveal" id="v0-9-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v0.9.0 <span class="version-badge beta">Beta 2</span></h2>
+										<time class="version-date" datetime="2025-10-01">October 1, 2025</time>
+									</div>
+									<a href="https://github.com/island-ai/island/releases/tag/v0.9.0" target="_blank" rel="noopener" class="version-link" aria-label="View on GitHub">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+									</a>
+								</header>
+								<p class="version-summary">File awareness, drag-drop, and Windows 11 tray integration.</p>
+
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li>Drag folders/files into chat — instant context, write-back to disk.</li>
+											<li>Windows 11 tray integration (Mica backdrop, right-click menu).</li>
+											<li>Portable ZIP distribution.</li>
+											<li>Settings: Model tab (temperature, top-p, max tokens), Indexing tab (include/exclude patterns).</li>
+											<li>Keyboard shortcuts: Win+Shift+I (open), Ctrl+Enter (send), Escape (cancel).</li>
+										</ul>
+									</section>
+									<section class="change-category">
+										<h3 class="category-title changed">Changed</h3>
+										<ul class="change-list">
+											<li>Switched from Llama 3.1 8B to Llama 3.2 3B (faster, better code quality at 3B).</li>
+											<li>Indexer rewritten in Rust (was Node.js) — 10x faster, lower memory.</li>
+										</ul>
+									</section>
+									<section class="change-category">
+										<h3 class="category-title fixed">Fixed</h3>
+										<ul class="change-list">
+											<li>Chat history loss on tray app restart.</li>
+											<li>High CPU on idle (polling loop in indexer).</li>
+											<li>Unicode handling in file paths (Windows wide-char APIs).</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+
+							<article class="version-entry reveal" id="v0-8-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v0.8.0 <span class="version-badge beta">Beta 1</span></h2>
+										<time class="version-date" datetime="2025-08-15">August 15, 2025</time>
+									</div>
+									<a href="https://github.com/island-ai/island/releases/tag/v0.8.0" target="_blank" rel="noopener" class="version-link" aria-label="View on GitHub">
+										<svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+									</a>
+								</header>
+								<p class="version-summary">First public beta. Background tasks, local indexer, tray app.</p>
+
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li>Background task engine (queue, persist, notify).</li>
+											<li>Local semantic indexer (Tree-sitter + embeddings).</li>
+											<li>System tray app with global hotkey.</li>
+											<li>Chat UI with markdown rendering, code blocks, copy buttons.</li>
+											<li>Model: Llama 3.1 8B Q4_K_M bundled.</li>
+											<li>DirectML GPU acceleration.</li>
+										</ul>
+									</section>
+									<section class="change-category">
+										<h3 class="category-title fixed">Fixed</h3>
+										<ul class="change-list">
+											<li>Model load failure on systems without AVX2 (fallback to scalar).</li>
+											<li>Tray app crash on secondary monitor DPI change.</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+
+							<article class="version-entry reveal" id="v0-7-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v0.7.0 <span class="version-badge alpha">Alpha</span></h2>
+										<time class="version-date" datetime="2025-06-20">June 20, 2025</time>
+									</div>
+								</header>
+								<p class="version-summary">Internal alpha. Core chat loop, local model, basic indexer.</p>
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li>Local chat with Llama 3 8B (GGUF).</li>
+											<li>File watcher + basic embedding indexer.</li>
+											<li>Tauri-based tray app prototype.</li>
+											<li>NSIS installer skeleton.</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+
+							<article class="version-entry reveal" id="v0-6-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v0.6.0 <span class="version-badge alpha">Alpha</span></h2>
+										<time class="version-date" datetime="2025-05-01">May 1, 2025</time>
+									</div>
+								</header>
+								<p class="version-summary">Rust indexer prototype, DirectML integration.</p>
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li>Rust indexer with Tree-sitter parsers.</li>
+											<li>DirectML backend for llama.cpp.</li>
+											<li>SQLite-backed embedding store.</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+
+							<article class="version-entry reveal" id="v0-5-0">
+								<header class="version-header">
+									<div class="version-meta">
+										<h2 class="version-title">v0.5.0 <span class="version-badge alpha">Alpha</span></h2>
+										<time class="version-date" datetime="2025-03-15">March 15, 2025</time>
+									</div>
+								</header>
+								<p class="version-summary">Project inception. Local llama.cpp + Node.js prototype.</p>
+								<div class="changes">
+									<section class="change-category">
+										<h3 class="category-title added">Added</h3>
+										<ul class="change-list">
+											<li>llama.cpp integration in Node.js (native addon).</li>
+											<li>Basic chat CLI.</li>
+											<li>File watcher with chokidar.</li>
+										</ul>
+									</section>
+								</div>
+							</article>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-hero {
+		padding: calc(var(--island-section-pad) + 64px) 5% 3rem;
+		text-align: center;
+		background: var(--island-dark);
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.page-hero h1 {
+		font-size: var(--island-h1);
+		font-weight: 800;
+		letter-spacing: -2px;
+		margin-bottom: 1rem;
+	}
+
+	.page-lead {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		color: var(--island-gray);
+		max-width: 60ch;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.page-lead a:hover {
+		color: var(--island-lime);
+	}
+
+	.changelog-section {
+		padding: var(--island-section-pad);
+	}
+
+	.changelog-grid {
+		display: grid;
+		gap: 3rem;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 900px) {
+		.changelog-grid {
+			grid-template-columns: 260px 1fr;
+		}
+	}
+
+	.sidebar-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 1.5rem;
+		margin-bottom: 1.5rem;
+		position: sticky;
+		top: 100px;
+	}
+
+	.sidebar-title {
+		font-size: var(--island-small);
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		color: var(--island-white);
+		margin-bottom: 1rem;
+	}
+
+	.version-nav {
+		position: sticky;
+		top: 100px;
+	}
+
+	.version-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.version-list a {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 0.5rem 0.75rem;
+		border-radius: var(--island-radius-button);
+		font-size: var(--island-small);
+		font-family: var(--island-mono);
+		color: var(--island-text-muted);
+		transition: background var(--island-motion), color var(--island-motion);
+	}
+
+	.version-list a:hover,
+	.version-list a.active {
+		background: rgba(163, 230, 53, 0.1);
+		color: var(--island-lime);
+	}
+
+	.version-badge {
+		padding: 0.125rem 0.5rem;
+		border-radius: var(--island-radius-button);
+		font-size: 0.625rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.02em;
+	}
+
+	.version-badge.stable {
+		background: var(--island-lime);
+		color: #000;
+	}
+
+	.version-badge.beta {
+		background: rgba(59, 130, 246, 0.2);
+		color: #60a5fa;
+	}
+
+	.version-badge.alpha {
+		background: rgba(249, 115, 22, 0.2);
+		color: #fb923c;
+	}
+
+	.link-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.link-list a {
+		font-size: var(--island-small);
+		color: var(--island-text-muted);
+		transition: color var(--island-motion);
+	}
+
+	.link-list a:hover {
+		color: var(--island-lime);
+	}
+
+	.download-link {
+		color: var(--island-lime) !important;
+		font-weight: 600;
+	}
+
+	.changelog-content {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+	}
+
+	.version-entry {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		overflow: hidden;
+	}
+
+	.version-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 1.5rem;
+		border-bottom: 1px solid var(--island-border);
+		background: var(--island-dark);
+	}
+
+	.version-meta {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+
+	.version-title {
+		font-size: 1.25rem;
+		font-weight: 700;
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+	}
+
+	.version-date {
+		font-size: var(--island-small);
+		color: var(--island-gray);
+		font-family: var(--island-mono);
+	}
+
+	.version-link {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 36px;
+		height: 36px;
+		border-radius: var(--island-radius-button);
+		color: var(--island-text-muted);
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		transition: border-color var(--island-motion), color var(--island-motion);
+	}
+
+	.version-link:hover {
+		border-color: var(--island-lime);
+		color: var(--island-lime);
+	}
+
+	.version-summary {
+		padding: 1rem 1.5rem;
+		border-bottom: 1px solid var(--island-border);
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		background: var(--island-dark);
+	}
+
+	.changes {
+		padding: 1.5rem;
+	}
+
+	.change-category {
+		margin-bottom: 1.5rem;
+	}
+
+	.change-category:last-child {
+		margin-bottom: 0;
+	}
+
+	.category-title {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: var(--island-small);
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		margin-bottom: 0.75rem;
+		padding: 0.25rem 0.75rem;
+		border-radius: var(--island-radius-button);
+	}
+
+	.category-title.added {
+		color: var(--island-lime);
+		background: rgba(163, 230, 53, 0.1);
+	}
+
+	.category-title.changed {
+		color: #60a5fa;
+		background: rgba(59, 130, 246, 0.1);
+	}
+
+	.category-title.fixed {
+		color: #fb923c;
+		background: rgba(249, 115, 22, 0.1);
+	}
+
+	.category-title.security {
+		color: #f87171;
+		background: rgba(248, 113, 113, 0.1);
+	}
+
+	.change-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.change-list li {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.7;
+		padding-left: 1.5rem;
+		position: relative;
+	}
+
+	.change-list li::before {
+		content: '—';
+		position: absolute;
+		left: 0;
+		color: var(--island-gray);
+	}
+
+	.change-list strong {
+		color: var(--island-white);
+	}
+</style>

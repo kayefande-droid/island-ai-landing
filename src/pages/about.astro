@@ -1,0 +1,406 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>About — Island AI</title>
+		<meta name="description" content="Island AI is a local-first AI assistant for Windows. Built by developers who believe your code should never leave your machine." />
+		<link rel="stylesheet" href="/styles/island-tokens.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="About — Island AI" />
+		<meta property="og:description" content="Island AI is a local-first AI assistant for Windows. Built by developers who believe your code should never leave your machine." />
+		<meta property="og:image" content="/og-image.svg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="About — Island AI" />
+		<meta name="twitter:description" content="Island AI is a local-first AI assistant for Windows. Built by developers who believe your code should never leave your machine." />
+	</head>
+	<body>
+		<Nav />
+		<main>
+			<section class="page-hero" aria-labelledby="page-title">
+				<div class="container">
+					<h1 id="page-title" class="reveal">About Island AI</h1>
+					<p class="page-lead reveal">Local-first AI assistant for Windows. Your code, your machine, your rules.</p>
+				</div>
+			</section>
+
+			<section class="about-section" aria-labelledby="mission-heading">
+				<div class="container">
+					<div class="about-grid">
+						<div class="about-copy reveal">
+							<h2 id="mission-heading">Our mission</h2>
+							<p>We started Island because every AI tool we tried wanted our code in the cloud. That's a non-starter for anyone working on proprietary codebases, in regulated industries, or who simply values privacy.</p>
+							<p>Island runs entirely on your Windows PC. The model, the indexer, the runtime — everything bundles in a single installer. No account creation. No telemetry. No network calls unless you explicitly add an API key.</p>
+							<p>We believe developers deserve an AI assistant that respects the same boundaries they do.</p>
+						</div>
+						<div class="about-visual reveal-scale" aria-hidden="true">
+							<div class="principles-card">
+								<h3>Our principles</h3>
+								<ul class="principles-list">
+									<li>
+										<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+										<span>Local-first — your data never leaves your machine</span>
+									</li>
+									<li>
+										<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+										<span>No telemetry — we don't track what you do</span>
+									</li>
+									<li>
+										<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+										<span>Offline-capable — works without internet</span>
+									</li>
+									<li>
+										<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+										<span>Transparent — open weights, auditable behavior</span>
+									</li>
+									<li>
+										<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+										<span>Developer-first — built for real workflows</span>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="team-section" aria-labelledby="team-heading">
+				<div class="container">
+					<header class="section-head reveal">
+						<h2 id="team-heading" class="section-title">The team</h2>
+						<p class="section-lead">A small group of engineers who've built developer tools at places like Microsoft, GitHub, and Vercel.</p>
+					</header>
+					<div class="team-grid reveal-stagger">
+						<article class="team-member">
+							<div class="member-avatar" aria-hidden="true">AC</div>
+							<h3 class="member-name">Alex Chen</h3>
+							<p class="member-role">Founder & CEO</p>
+							<p class="member-bio">Formerly GitHub Copilot team. Believes local AI is the next major shift in developer tooling.</p>
+						</article>
+						<article class="team-member">
+							<div class="member-avatar" aria-hidden="true">SR</div>
+							<h3 class="member-name">Sam Rodriguez</h3>
+							<p class="member-role">Founder & CTO</p>
+							<p class="member-bio">Ex-Microsoft Research, ONNX Runtime. Obsessed with making models fast on consumer hardware.</p>
+						</article>
+						<article class="team-member">
+							<div class="member-avatar" aria-hidden="true">JK</div>
+							<h3 class="member-name">Jordan Kim</h3>
+							<p class="member-role">Founding Engineer</p>
+							<p class="member-bio">Built internal AI tools at Vercel. Writes the kind of docs she wishes existed.</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="tech-section" aria-labelledby="tech-heading">
+				<div class="container">
+					<div class="tech-grid">
+						<div class="tech-copy reveal">
+							<h2 id="tech-heading">Built on open foundations</h2>
+							<p>Island bundles quantised Llama 3.2 3B, runs via llama.cpp with DirectML/CUDA/Metal backends, and uses a custom Windows-native indexer written in Rust. The installer is built with NSIS, the tray app with Tauri.</p>
+							<p>We contribute upstream fixes and performance improvements back to llama.cpp, tokenizers, and the wider local AI ecosystem.</p>
+							<div class="tech-links">
+								<a href="#" class="btn btn-outline">View on GitHub</a>
+								<a href="#" class="btn btn-primary">Contribute</a>
+							</div>
+						</div>
+						<div class="tech-logos reveal-fade" aria-hidden="true">
+							<div class="logo-row">
+								<span class="logo-label">Llama.cpp</span>
+								<span class="logo-label">ONNX Runtime</span>
+								<span class="logo-label">Rust</span>
+								<span class="logo-label">Tauri</span>
+							</div>
+							<div class="logo-row">
+								<span class="logo-label">DirectML</span>
+								<span class="logo-label">NSIS</span>
+								<span class="logo-label">Tree-sitter</span>
+								<span class="logo-label">SQLite</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="cta-section" aria-labelledby="cta-heading">
+				<div class="container">
+					<div class="cta-card reveal-scale">
+						<h2 id="cta-heading">Join us</h2>
+						<p>We're hiring engineers who care about local-first software. No AI PhD required — just curiosity and craft.</p>
+						<a href="/careers" class="btn btn-primary">View open roles</a>
+					</div>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-hero {
+		padding: calc(var(--island-section-pad) + 64px) 5% 3rem;
+		text-align: center;
+		background: var(--island-dark);
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.page-hero h1 {
+		font-size: var(--island-h1);
+		font-weight: 800;
+		letter-spacing: -2px;
+		margin-bottom: 1rem;
+	}
+
+	.page-lead {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		color: var(--island-gray);
+		max-width: 60ch;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.about-section {
+		padding: var(--island-section-pad);
+	}
+
+	.about-grid {
+		display: grid;
+		gap: 3rem;
+		max-width: 1100px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 900px) {
+		.about-grid {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+
+	.about-copy h2 {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1.5rem;
+	}
+
+	.about-copy p {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.8;
+		margin-bottom: 1rem;
+	}
+
+	.principles-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 2rem;
+		height: fit-content;
+	}
+
+	.principles-card h3 {
+		font-size: 1.125rem;
+		font-weight: 700;
+		margin-bottom: 1.5rem;
+		color: var(--island-lime);
+	}
+
+	.principles-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+
+	.principles-list li {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.75rem;
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.6;
+	}
+
+	.principles-list svg {
+		color: var(--island-lime);
+		flex-shrink: 0;
+		margin-top: 2px;
+	}
+
+	.team-section {
+		padding: var(--island-section-pad);
+		background: var(--island-dark);
+	}
+
+	.section-head {
+		text-align: center;
+		max-width: 700px;
+		margin: 0 auto 4rem;
+	}
+
+	.section-title {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1rem;
+	}
+
+	.section-lead {
+		font-size: 1.125rem;
+		color: var(--island-gray);
+		line-height: 1.6;
+	}
+
+	.team-grid {
+		display: grid;
+		gap: 1.5rem;
+		max-width: 900px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 768px) {
+		.team-grid {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	.team-member {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 2rem;
+		text-align: center;
+	}
+
+	.member-avatar {
+		width: 72px;
+		height: 72px;
+		border-radius: 50%;
+		background: rgba(163, 230, 53, 0.15);
+		color: var(--island-lime);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-family: var(--island-mono);
+		font-size: 1.25rem;
+		font-weight: 700;
+		margin: 0 auto 1rem;
+	}
+
+	.member-name {
+		font-size: 1.125rem;
+		font-weight: 700;
+		margin-bottom: 0.25rem;
+	}
+
+	.member-role {
+		font-size: var(--island-small);
+		color: var(--island-lime);
+		margin-bottom: 1rem;
+	}
+
+	.member-bio {
+		font-size: var(--island-small);
+		color: var(--island-gray);
+		line-height: 1.6;
+	}
+
+	.tech-section {
+		padding: var(--island-section-pad);
+	}
+
+	.tech-grid {
+		display: grid;
+		gap: 3rem;
+		max-width: 1100px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 900px) {
+		.tech-grid {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+
+	.tech-copy h2 {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1.5rem;
+	}
+
+	.tech-copy p {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.8;
+		margin-bottom: 1rem;
+	}
+
+	.tech-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
+		margin-top: 2rem;
+	}
+
+	.tech-logos {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+
+	.logo-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+	}
+
+	.logo-label {
+		padding: 0.75rem 1.25rem;
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-button);
+		font-family: var(--island-mono);
+		font-size: var(--island-small);
+		color: var(--island-text-muted);
+	}
+
+	.cta-section {
+		padding: var(--island-section-pad);
+		background: var(--island-dark);
+	}
+
+	.cta-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 3rem;
+		text-align: center;
+		max-width: 600px;
+		margin: 0 auto;
+	}
+
+	.cta-card h2 {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1rem;
+	}
+
+	.cta-card p {
+		font-size: var(--island-body);
+		color: var(--island-gray);
+		line-height: 1.7;
+		margin-bottom: 2rem;
+	}
+</style>

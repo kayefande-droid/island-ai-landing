@@ -1,0 +1,125 @@
+---
+interface Props {}
+---
+
+<section class="how" id="how-it-works" aria-labelledby="how-heading">
+	<div class="container">
+		<header class="section-head reveal">
+			<h2 id="how-heading" class="section-title">How it works</h2>
+			<p class="section-lead">Three steps from install to your first background task.</p>
+		</header>
+
+		<ol class="steps reveal-stagger" role="list">
+			<li class="step">
+				<div class="step-number" aria-hidden="true">01</div>
+				<div class="step-content">
+					<h3 class="step-title">Download and install</h3>
+					<p class="step-desc">Grab the Windows installer. It bundles a quantised model, the runtime and a tiny system tray app. No admin rights needed for portable mode.</p>
+				</div>
+			</li>
+			<li class="step">
+				<div class="step-number" aria-hidden="true">02</div>
+				<div class="step-content">
+					<h3 class="step-title">Open a project</h3>
+					<p class="step-desc">Launch Island, pick a folder or drag one in. The indexer runs locally — your code is embedded and searchable in seconds.</p>
+				</div>
+			</li>
+			<li class="step">
+				<div class="step-number" aria-hidden="true">03</div>
+				<div class="step-content">
+					<h3 class="step-title">Start a task</h3>
+					<p class="step-desc">Type what you need in plain English. Island plans the work, runs it in the background and notifies you when it's done.</p>
+				</div>
+			</li>
+		</ol>
+
+		<div class="how-note reveal-fade">
+			<p>Want more control? Add your own API keys in Settings to use cloud models for specific tasks — your local model stays the default.</p>
+		</div>
+	</div>
+</section>
+
+<style>
+	.how {
+		padding: var(--island-section-pad);
+		background: var(--island-dark);
+	}
+
+	.section-head {
+		text-align: center;
+		max-width: 700px;
+		margin: 0 auto 4rem;
+	}
+
+	.section-title {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1rem;
+	}
+
+	.section-lead {
+		font-size: 1.125rem;
+		color: var(--island-gray);
+		line-height: 1.6;
+	}
+
+	.steps {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 768px) {
+		.steps {
+			flex-direction: row;
+			align-items: stretch;
+		}
+	}
+
+	.step {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		padding: 2rem;
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		flex: 1;
+	}
+
+	@media (min-width: 768px) {
+		.step {
+			flex-direction: column;
+		}
+	}
+
+	.step-number {
+		font-family: var(--island-mono);
+		font-size: 1.5rem;
+		font-weight: 700;
+		color: var(--island-lime);
+		opacity: 0.6;
+	}
+
+	.step-title {
+		font-size: 1.125rem;
+		font-weight: 700;
+		margin-bottom: 0.5rem;
+	}
+
+	.step-desc {
+		font-size: var(--island-body);
+		color: var(--island-gray);
+		line-height: 1.7;
+	}
+
+	.how-note {
+		margin-top: 3rem;
+		text-align: center;
+		color: var(--island-gray);
+		font-size: var(--island-small);
+	}
+</style>

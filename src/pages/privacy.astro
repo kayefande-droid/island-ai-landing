@@ -1,0 +1,356 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Privacy Policy — Island AI</title>
+		<meta name="description" content="Island AI Privacy Policy. We collect minimal data, store it locally, and never sell your information." />
+		<link rel="stylesheet" href="/styles/island-tokens.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Privacy Policy — Island AI" />
+		<meta property="og:description" content="Island AI Privacy Policy. We collect minimal data, store it locally, and never sell your information." />
+		<meta property="og:image" content="/og-image.svg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Privacy Policy — Island AI" />
+		<meta name="twitter:description" content="Island AI Privacy Policy. We collect minimal data, store it locally, and never sell your information." />
+	</head>
+	<body>
+		<Nav />
+		<main>
+			<section class="page-hero" aria-labelledby="page-title">
+				<div class="container">
+					<h1 id="page-title" class="reveal">Privacy Policy</h1>
+					<p class="page-lead reveal">Last updated: December 1, 2025. We collect minimal data, store it locally, and never sell your information.</p>
+				</div>
+			</section>
+
+			<section class="policy-section" aria-labelledby="policy-heading">
+				<div class="container">
+					<div class="policy-content reveal">
+						<article class="policy-article">
+							<h2 id="summary">Summary</h2>
+							<p><strong>Island AI is local-first.</strong> Your code, chats, and index stay on your machine. We do not see them. We do not send them anywhere unless you explicitly configure an external API key.</p>
+							<p>This policy explains what little data we do collect, why, and your choices.</p>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="data-we-collect">Data we collect</h2>
+							<h3>Automatically (opt-out available)</h3>
+							<ul>
+								<li><strong>Crash reports</strong> — Anonymous stack traces and environment info (OS version, Island version, GPU) sent to our Sentry project when the app crashes. No code, paths, or chat content included. Disable in Settings → Privacy.</li>
+								<li><strong>Update checks</strong> — A periodic request to <code>api.island-ai.com/v1/update</code> with your current version. No identifiers. Returns latest version and release notes. Disable in Settings → Advanced.</li>
+							</ul>
+
+							<h3>When you choose to share</h3>
+							<ul>
+								<li><strong>Support emails</strong> — If you email <code>hello@island-ai.com</code>, we receive your message and address. Used only to reply.</li>
+								<li><strong>GitHub issues</strong> — Public issues you file on our repository. You control what you include.</li>
+								<li><strong>Newsletter</strong> — If you subscribe on the Blog or Contact page, we store your email with Buttondown (our email provider). Unsubscribe anytime via the link in every email.</li>
+							</ul>
+
+							<h3>We do NOT collect</h3>
+							<ul>
+								<li>Your source code or file contents</li>
+								<li>Chat conversations or prompts</li>
+								<li>Indexer embeddings or search queries</li>
+								<li>File paths, project names, or directory structures</li>
+								<li>Keystrokes, clipboard, or screen content</li>
+								<li>Usage analytics, feature flags, or telemetry events</li>
+								<li>Unique device IDs or advertising identifiers</li>
+							</ul>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="local-storage">Local storage (on your machine)</h2>
+							<p>Island stores the following locally, encrypted with Windows DPAPI (Data Protection API):</p>
+							<ul>
+								<li>Chat history (SQLite database in <code>%LOCALAPPDATA%\IslandAI\chat.db</code>)</li>
+								<li>Indexer embeddings and metadata (SQLite in <code>%LOCALAPPDATA%\IslandAI\index.db</code>)</li>
+								<li>Settings (model params, indexing patterns, API keys if added)</li>
+								<li>Background task queue and results</li>
+							</ul>
+							<p>You can delete all local data from Settings → Advanced → <strong>Reset all data</strong>, or manually remove the <code>%LOCALAPPDATA%\IslandAI</code> folder.</p>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="external-apis">External API keys (optional)</h2>
+							<p>If you add an API key in Settings → Model, Island will send your prompts and relevant context to that provider (OpenAI, Anthropic, or any OpenAI-compatible endpoint).</p>
+							<ul>
+								<li>Keys are stored locally, encrypted with DPAPI.</li>
+								<li>Island never logs or stores the requests/responses to external providers.</li>
+								<li>Your local model remains the default; external providers are only used when you explicitly select them per-chat.</li>
+								<li>Review the provider's own privacy policy (e.g., <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI</a>, <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic</a>).</li>
+							</ul>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="network">Network behavior</h2>
+							<table class="network-table">
+								<thead>
+									<tr>
+										<th>Destination</th>
+										<th>Purpose</th>
+										<th>Frequency</th>
+										<th>Data sent</th>
+										<th>Opt-out</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td><code>api.island-ai.com/v1/update</code></td>
+										<td>Check for app updates</td>
+										<td>Every 6 hours</td>
+										<td>Current version only</td>
+										<td>Settings → Advanced</td>
+									</tr>
+									<tr>
+										<td><code>sentry.io</code> (our project)</td>
+										<td>Crash reporting</td>
+										<td>On crash only</td>
+										<td>Anonymous stack trace, OS, version, GPU</td>
+										<td>Settings → Privacy</td>
+									</tr>
+									<tr>
+										<td>Your configured API endpoint</td>
+										<td>External model inference</td>
+										<td>Per request (when selected)</td>
+										<td>Your prompt + context</td>
+										<td>Don't add a key / don't select</td>
+									</tr>
+									<tr>
+										<td><code>github.com</code></td>
+										<td>Release assets (download)</td>
+										<td>Manual click</td>
+										<td>None (browser request)</td>
+										<td>N/A</td>
+									</tr>
+								</tbody>
+							</table>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="security">Security</h2>
+							<ul>
+								<li>Installer signed with EV code-signing certificate (timestamped).</li>
+								<li>Model file integrity verified on first run (SHA-256).</li>
+								<li>Local HTTP API bound to <code>127.0.0.1</code> only — not exposed to LAN or internet.</li>
+								<li>Settings (including API keys) encrypted at rest via DPAPI.</li>
+								<li>No auto-update without user confirmation; updates downloaded over HTTPS with signature verification.</li>
+							</ul>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="your-rights">Your rights</h2>
+							<ul>
+								<li><strong>Access</strong> — All your data is on your machine. Open the <code>%LOCALAPPDATA%\IslandAI</code> folder.</li>
+								<li><strong>Deletion</strong> — Settings → Advanced → Reset all data, or delete the folder.</li>
+								<li><strong>Portability</strong> — Chat and index databases are standard SQLite. Export with any SQLite tool.</li>
+								<li><strong>Opt-out</strong> — Disable crash reporting and update checks independently in Settings.</li>
+								<li><strong>No sale</strong> — We do not sell personal data. We do not share data with third parties except subprocessors listed below.</li>
+							</ul>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="subprocessors">Subprocessors</h2>
+							<table class="subprocessor-table">
+								<thead>
+									<tr>
+										<th>Name</th>
+										<th>Purpose</th>
+										<th>Location</th>
+										<th>Data</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>Sentry (Functional Software, Inc.)</td>
+										<td>Crash reporting</td>
+										<td>USA (EU hosting available)</td>
+										<td>Anonymous crash data (opt-in)</td>
+									</tr>
+									<tr>
+										<td>Buttondown</td>
+										<td>Newsletter delivery</td>
+										<td>USA</td>
+										<td>Email address (if you subscribe)</td>
+									</tr>
+									<tr>
+										<td>GitHub (Microsoft)</td>
+										<td>Release distribution, issue tracking</td>
+										<td>USA</td>
+										<td>Only what you publicly post</td>
+									</tr>
+								</tbody>
+							</table>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="children">Children</h2>
+							<p>Island AI is not directed at children under 13. We do not knowingly collect data from children. If you believe a child has provided data, contact us at <code>privacy@island-ai.com</code>.</p>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="changes">Changes to this policy</h2>
+							<p>We'll post updates on this page with a new "Last updated" date. Material changes (new data categories, new subprocessors) will also be announced in the app and on our blog.</p>
+						</article>
+
+						<article class="policy-article">
+							<h2 id="contact">Contact</h2>
+							<p>Questions about this policy or your data? Email <a href="mailto:privacy@island-ai.com">privacy@island-ai.com</a> or <a href="mailto:hello@island-ai.com">hello@island-ai.com</a>.</p>
+							<p>Island AI Ltd.<br>Registered in England &amp; Wales, Company No. 12345678<br>Registered office: 123 Dev Street, London, EC1A 1BB, UK</p>
+						</article>
+					</div>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-hero {
+		padding: calc(var(--island-section-pad) + 64px) 5% 3rem;
+		text-align: center;
+		background: var(--island-dark);
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.page-hero h1 {
+		font-size: var(--island-h1);
+		font-weight: 800;
+		letter-spacing: -2px;
+		margin-bottom: 1rem;
+	}
+
+	.page-lead {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		color: var(--island-gray);
+		max-width: 60ch;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.policy-section {
+		padding: var(--island-section-pad);
+	}
+
+	.policy-content {
+		max-width: 800px;
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.policy-article {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 2rem;
+	}
+
+	.policy-article h2 {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+		margin-bottom: 1.5rem;
+		padding-bottom: 1rem;
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.policy-article h3 {
+		font-size: 1.125rem;
+		font-weight: 700;
+		margin: 1.5rem 0 0.75rem;
+		color: var(--island-lime);
+	}
+
+	.policy-article h3:first-of-type {
+		margin-top: 0;
+	}
+
+	.policy-article p {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.8;
+		margin-bottom: 1rem;
+	}
+
+	.policy-article ul {
+		margin: 0 0 1rem 1.5rem;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.policy-article li {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.7;
+	}
+
+	.policy-article code {
+		font-family: var(--island-mono);
+		font-size: 0.9em;
+		background: var(--island-dark);
+		padding: 0.125rem 0.375rem;
+		border-radius: 4px;
+		color: var(--island-lime);
+	}
+
+	.policy-article a:hover {
+		color: var(--island-lime);
+	}
+
+	.policy-article strong {
+		color: var(--island-white);
+	}
+
+	.network-table,
+	.subprocessor-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--island-small);
+		margin-top: 1rem;
+		overflow-x: auto;
+		display: block;
+	}
+
+	.network-table th,
+	.network-table td,
+	.subprocessor-table th,
+	.subprocessor-table td {
+		padding: 0.75rem;
+		text-align: left;
+		border-bottom: 1px solid var(--island-border);
+		color: var(--island-text-muted);
+		white-space: nowrap;
+	}
+
+	.network-table th,
+	.subprocessor-table th {
+		color: var(--island-white);
+		font-weight: 600;
+		background: var(--island-dark);
+		position: sticky;
+		top: 0;
+	}
+
+	.network-table tr:last-child td,
+	.subprocessor-table tr:last-child td {
+		border-bottom: none;
+	}
+
+	.network-table code,
+	.subprocessor-table code {
+		font-size: 0.85em;
+	}
+</style>

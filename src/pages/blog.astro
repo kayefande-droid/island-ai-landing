@@ -1,0 +1,538 @@
+---
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Blog — Island AI</title>
+		<meta name="description" content="Updates, tutorials, and deep dives from the Island AI team. Local-first AI, Windows development, and the future of developer tooling." />
+		<link rel="stylesheet" href="/styles/island-tokens.css" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Blog — Island AI" />
+		<meta property="og:description" content="Updates, tutorials, and deep dives from the Island AI team. Local-first AI, Windows development, and the future of developer tooling." />
+		<meta property="og:image" content="/og-image.svg" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="Blog — Island AI" />
+		<meta name="twitter:description" content="Updates, tutorials, and deep dives from the Island AI team. Local-first AI, Windows development, and the future of developer tooling." />
+	</head>
+	<body>
+		<Nav />
+		<main>
+			<section class="page-hero" aria-labelledby="page-title">
+				<div class="container">
+					<h1 id="page-title" class="reveal">Blog</h1>
+					<p class="page-lead reveal">Updates, tutorials, and deep dives from the Island AI team.</p>
+				</div>
+			</section>
+
+			<section class="blog-section" aria-labelledby="posts-heading">
+				<div class="container">
+					<div class="blog-grid">
+						<aside class="blog-sidebar reveal">
+							<div class="sidebar-card">
+								<h3 class="sidebar-title">Categories</h3>
+								<ul class="category-list">
+									<li><a href="#" class="active">All posts</a></li>
+									<li><a href="#">Releases</a></li>
+									<li><a href="#">Tutorials</a></li>
+									<li><a href="#">Deep dives</a></li>
+									<li><a href="#">Community</a></li>
+								</ul>
+							</div>
+							<div class="sidebar-card">
+								<h3 class="sidebar-title">Newsletter</h3>
+								<p class="sidebar-text">Get Island updates in your inbox. No spam, unsubscribe anytime.</p>
+								<form class="newsletter-form" action="#" method="POST">
+									<label for="email" class="visually-hidden">Email address</label>
+									<input type="email" id="email" name="email" placeholder="your@email.com" required />
+									<button type="submit" class="btn btn-primary">Subscribe</button>
+								</form>
+								<p class="sidebar-note">By subscribing, you agree to our <a href="/privacy">Privacy Policy</a>.</p>
+							</div>
+						</aside>
+
+						<div class="blog-posts">
+							<header class="posts-header reveal">
+								<h2 id="posts-heading" class="section-title">Latest posts</h2>
+							</header>
+
+							<ul class="posts-list reveal-stagger" role="list">
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-12-01">December 1, 2025</time>
+											<span class="post-category">Release</span>
+											<span class="post-read-time">3 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">Island AI v1.0.0 — First stable release</a></h3>
+										<p class="post-excerpt">The first stable release bundles Llama 3.2 3B, background task queues, file-aware chat, and a Windows-native installer. Here's what's inside and how to get started.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">AC</div>
+											<div class="author-info">
+												<span class="author-name">Alex Chen</span>
+												<time class="author-date" datetime="2025-12-01">Dec 1, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read Island AI v1.0.0 — First stable release">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-11-20">November 20, 2025</time>
+											<span class="post-category">Tutorial</span>
+											<span class="post-read-time">8 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">Running background refactors while you sleep</a></h3>
+										<p class="post-excerpt">How to queue up a full codebase migration, generate tests for legacy modules, and wake up to clean PRs — all without your code leaving your machine.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">JK</div>
+											<div class="author-info">
+												<span class="author-name">Jordan Kim</span>
+												<time class="author-date" datetime="2025-11-20">Nov 20, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read Running background refactors while you sleep">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-11-10">November 10, 2025</time>
+											<span class="post-category">Deep dive</span>
+											<span class="post-read-time">12 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">How we made Llama 3.2 3B fast on Windows</a></h3>
+										<p class="post-excerpt">DirectML, INT4 quantisation, flash attention, and a custom Rust indexer. The engineering choices that make a 3B model feel snappy on a laptop GPU.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">SR</div>
+											<div class="author-info">
+												<span class="author-name">Sam Rodriguez</span>
+												<time class="author-date" datetime="2025-11-10">Nov 10, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read How we made Llama 3.2 3B fast on Windows">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-10-28">October 28, 2025</time>
+											<span class="post-category">Community</span>
+											<span class="post-read-time">5 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">Island in air-gapped environments</a></h3>
+										<p class="post-excerpt">A defense contractor shares how they run Island on classified networks with zero internet access. What worked, what needed tweaking, and lessons for secure deployments.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">MH</div>
+											<div class="author-info">
+												<span class="author-name">Marcus Chen (Guest)</span>
+												<time class="author-date" datetime="2025-10-28">Oct 28, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read Island in air-gapped environments">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-10-15">October 15, 2025</time>
+											<span class="post-category">Tutorial</span>
+											<span class="post-read-time">6 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">Bring your own model: adding API keys</a></h3>
+										<p class="post-excerpt">Island defaults to local inference, but you can plug in OpenAI, Anthropic, or any OpenAI-compatible endpoint for specific tasks. Here's how to set it up.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">JK</div>
+											<div class="author-info">
+												<span class="author-name">Jordan Kim</span>
+												<time class="author-date" datetime="2025-10-15">Oct 15, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read Bring your own model: adding API keys">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+
+								<li class="post-card">
+									<article class="post">
+										<div class="post-meta">
+											<time datetime="2025-10-01">October 1, 2025</time>
+											<span class="post-category">Release</span>
+											<span class="post-read-time">4 min read</span>
+										</div>
+										<h3 class="post-title"><a href="#">Island AI v0.9.0 — Beta 2: File awareness and drag-drop</a></h3>
+										<p class="post-excerpt">Drag folders into chat, get instant context, and have Island write changes back to disk. Plus: improved Windows 11 tray integration and portable ZIP support.</p>
+										<div class="post-author">
+											<div class="author-avatar" aria-hidden="true">AC</div>
+											<div class="author-info">
+												<span class="author-name">Alex Chen</span>
+												<time class="author-date" datetime="2025-10-01">Oct 1, 2025</time>
+											</div>
+										</div>
+										<a href="#" class="post-link" aria-label="Read Island AI v0.9.0 — Beta 2: File awareness and drag-drop">
+											<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											Read more
+										</a>
+									</article>
+								</li>
+							</ul>
+
+							<nav class="pagination reveal-fade" aria-label="Pagination">
+								<a href="#" class="pagination-link active" aria-current="page">1</a>
+								<a href="#" class="pagination-link">2</a>
+								<a href="#" class="pagination-link">3</a>
+								<span class="pagination-ellipsis" aria-hidden="true">…</span>
+								<a href="#" class="pagination-link">8</a>
+								<a href="#" class="pagination-link next" aria-label="Next page">
+									<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+								</a>
+							</nav>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+		<Footer />
+	</body>
+</html>
+
+<style>
+	.page-hero {
+		padding: calc(var(--island-section-pad) + 64px) 5% 3rem;
+		text-align: center;
+		background: var(--island-dark);
+		border-bottom: 1px solid var(--island-border);
+	}
+
+	.page-hero h1 {
+		font-size: var(--island-h1);
+		font-weight: 800;
+		letter-spacing: -2px;
+		margin-bottom: 1rem;
+	}
+
+	.page-lead {
+		font-size: clamp(1.125rem, 2vw, 1.25rem);
+		color: var(--island-gray);
+		max-width: 60ch;
+		margin: 0 auto;
+		line-height: 1.7;
+	}
+
+	.blog-section {
+		padding: var(--island-section-pad);
+	}
+
+	.blog-grid {
+		display: grid;
+		gap: 3rem;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	@media (min-width: 900px) {
+		.blog-grid {
+			grid-template-columns: 280px 1fr;
+		}
+	}
+
+	.sidebar-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		padding: 1.5rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.sidebar-title {
+		font-size: var(--island-small);
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		color: var(--island-white);
+		margin-bottom: 1rem;
+	}
+
+	.category-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.category-list a {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		padding: 0.5rem 0;
+		border-radius: var(--island-radius-button);
+		transition: color var(--island-motion);
+	}
+
+	.category-list a:hover,
+	.category-list a.active {
+		color: var(--island-lime);
+	}
+
+	.sidebar-text {
+		font-size: var(--island-small);
+		color: var(--island-gray);
+		line-height: 1.6;
+		margin-bottom: 1rem;
+	}
+
+	.newsletter-form {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+	}
+
+	.newsletter-form input {
+		padding: 12px 16px;
+		background: var(--island-dark);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-button);
+		color: var(--island-white);
+		font-family: var(--island-sans);
+		font-size: var(--island-small);
+		min-height: 44px;
+	}
+
+	.newsletter-form input:focus {
+		outline: none;
+		border-color: var(--island-lime);
+	}
+
+	.newsletter-form .btn {
+		min-height: 44px;
+	}
+
+	.sidebar-note {
+		font-size: 0.75rem;
+		color: var(--island-gray);
+		margin-top: 0.5rem;
+	}
+
+	.sidebar-note a:hover {
+		color: var(--island-lime);
+	}
+
+	.posts-header {
+		margin-bottom: 2rem;
+	}
+
+	.section-title {
+		font-size: var(--island-h2);
+		font-weight: 800;
+		letter-spacing: -0.02em;
+	}
+
+	.posts-list {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+
+	.post-card {
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-card);
+		overflow: hidden;
+		transition: border-color var(--island-motion), box-shadow var(--island-motion);
+	}
+
+	.post-card:hover {
+		border-color: var(--island-border-muted);
+		box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+	}
+
+	.post {
+		padding: 1.5rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+
+	.post-meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.75rem;
+		font-size: var(--island-small);
+		color: var(--island-gray);
+	}
+
+	.post-category {
+		padding: 0.125rem 0.5rem;
+		background: rgba(163, 230, 53, 0.15);
+		color: var(--island-lime);
+		border-radius: var(--island-radius-button);
+		font-size: 0.75rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.02em;
+	}
+
+	.post-read-time {
+		font-family: var(--island-mono);
+	}
+
+	.post-title {
+		font-size: 1.25rem;
+		font-weight: 700;
+		line-height: 1.3;
+		margin: 0;
+	}
+
+	.post-title a {
+		color: var(--island-white);
+		transition: color var(--island-motion);
+	}
+
+	.post-title a:hover {
+		color: var(--island-lime);
+	}
+
+	.post-excerpt {
+		font-size: var(--island-body);
+		color: var(--island-text-muted);
+		line-height: 1.7;
+		margin: 0;
+	}
+
+	.post-author {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding-top: 0.5rem;
+		border-top: 1px solid var(--island-border);
+	}
+
+	.author-avatar {
+		width: 32px;
+		height: 32px;
+		border-radius: 50%;
+		background: rgba(163, 230, 53, 0.15);
+		color: var(--island-lime);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-family: var(--island-mono);
+		font-size: 0.625rem;
+		font-weight: 700;
+		flex-shrink: 0;
+	}
+
+	.author-info {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.author-name {
+		font-size: var(--island-small);
+		font-weight: 600;
+		color: var(--island-white);
+	}
+
+	.author-date {
+		font-size: 0.75rem;
+		color: var(--island-gray);
+		font-family: var(--island-mono);
+	}
+
+	.post-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		font-size: var(--island-small);
+		font-weight: 600;
+		color: var(--island-lime);
+		margin-top: 0.25rem;
+		transition: gap var(--island-motion);
+	}
+
+	.post-link:hover {
+		gap: 0.75rem;
+	}
+
+	.pagination {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.5rem;
+		margin-top: 3rem;
+	}
+
+	.pagination-link {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 40px;
+		height: 40px;
+		padding: 0 12px;
+		background: var(--island-panel);
+		border: 1px solid var(--island-border);
+		border-radius: var(--island-radius-button);
+		color: var(--island-text-muted);
+		font-size: var(--island-small);
+		font-weight: 500;
+		transition: border-color var(--island-motion), color var(--island-motion), background var(--island-motion);
+	}
+
+	.pagination-link:hover {
+		border-color: var(--island-lime);
+		color: var(--island-lime);
+	}
+
+	.pagination-link.active {
+		background: var(--island-lime);
+		border-color: var(--island-lime);
+		color: #000;
+	}
+
+	.pagination-ellipsis {
+		color: var(--island-gray);
+	}
+
+	.visually-hidden {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+</style>
