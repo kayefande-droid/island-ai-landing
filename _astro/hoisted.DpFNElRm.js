@@ -1,0 +1,1 @@
+import"./hoisted.C1aVOmZI.js";(function(){var a=document.querySelectorAll(".faq-question");a.forEach(function(e){e.addEventListener("click",function(){var t=e.getAttribute("aria-expanded")==="true",n=e.getAttribute("aria-controls"),r=document.getElementById(n);e.setAttribute("aria-expanded",!t),t?r.hidden=!0:r.hidden=!1})})})();
