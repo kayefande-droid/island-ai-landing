@@ -3,6 +3,8 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://kayefande-droid.github.io',
+  base: '/island-ai-landing',
   server: {
     host: '0.0.0.0',
     port: 4321,
